@@ -51,10 +51,12 @@
             </div>
           </div>
 
-          <figure class="hero-shot">
-            <img src="./assets/track-satellite.png" alt="用户提供的两步路卫星地图截图，左侧显示图层控件，地图上有红色轨迹和坐标卡片">
-            <figcaption><span>真实页面截图</span><span>图层控件 / 轨迹地图 / v1.0</span></figcaption>
-          </figure>
+          <div class="hero-visual">
+            <picture>
+              <source media="(min-width: 701px)" srcset="./assets/track-satellite.webp">
+              <img class="hero-visual-image" src="./assets/track-contour.webp" alt="2bulu Map Layers 实际页面截图，显示轨迹、地图图层控件和坐标信息" width="1692" height="1098" fetchpriority="high">
+            </picture>
+          </div>
         </div>
       </section>
 
@@ -77,16 +79,6 @@
           <article class="feature-card"><span class="feature-no">02</span><h3>等高线</h3><p>在 WGS84 底图上开启 ArcGIS 矢量等高线，调整颜色和透明度。</p></article>
           <article class="feature-card"><span class="feature-no">03</span><h3>坐标卡片</h3><p>右键地图查看并复制 GCJ02 / WGS84 六位小数坐标。</p></article>
           <article class="feature-card feature-card-blue"><span class="feature-no">04</span><h3>海拔与天气</h3><p>查询海拔，并把 WGS84 坐标交给 Windy 或 Meteoblue。</p></article>
-        <div class="screenshot-pair" aria-label="用户提供的扩展截图">
-          <figure>
-            <img src="./assets/track-contour.png" alt="等高线地图截图，红色轨迹穿过绿色山地地形，左侧显示 Mapy 图层控件">
-            <figcaption><span>等高线 / Mapy</span><span>用户截图</span></figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/track-satellite.png" alt="卫星地图截图，红色轨迹穿过山地，地图下方显示 GCJ02 和 WGS84 坐标卡片">
-            <figcaption><span>卫星图 / 坐标卡片</span><span>用户截图</span></figcaption>
-          </figure>
-        </div>
       </section>
 
       <section class="layers-section" id="layers">
