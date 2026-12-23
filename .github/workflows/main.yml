@@ -44,6 +44,21 @@ jobs:
         run: npx quartz plugin install
       - name: Build Quartz
         run: npx quartz build
+      - name: Copy optional 2bulu Map Layers release
+        shell: bash
+        run: |
+          # Quartz's Static emitter writes quartz/static into public/static.
+          # Copy this optional product page to the public root so its stable
+          # URLs remain /2bulu-map-layers/ and /downloads/....
+          if [ -d quartz/static/2bulu-map-layers ]; then
+            rm -rf public/2bulu-map-layers
+            mkdir -p public/2bulu-map-layers
+            cp -R quartz/static/2bulu-map-layers/. public/2bulu-map-layers/
+          fi
+          if compgen -G 'quartz/static/downloads/2bulu-map-layers-v*.crx' > /dev/null; then
+            mkdir -p public/downloads
+            cp quartz/static/downloads/2bulu-map-layers-v*.crx public/downloads/
+          fi
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
