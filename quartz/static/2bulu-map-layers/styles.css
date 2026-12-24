@@ -11,9 +11,9 @@
   --line-light: rgba(248, 251, 253, .2);
   --route: #d88952;
   --sky: #b9d9c0;
-  --display: "DIN Alternate", "Arial Narrow", "Bahnschrift", "Noto Sans SC", sans-serif;
-  --body: "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
-  --mono: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  --display: "Microsoft YaHei", "微软雅黑", "Segoe UI", sans-serif;
+  --body: "Microsoft YaHei", "微软雅黑", "Segoe UI", sans-serif;
+  --mono: "Microsoft YaHei", "微软雅黑", "Segoe UI", sans-serif;
   --max: 1120px;
 }
 
@@ -89,6 +89,7 @@ a:focus-visible { outline: 3px solid var(--route); outline-offset: 4px; }
   color: var(--sky);
 }
 
+.brand-mark img,
 .brand-mark svg { width: 34px; height: 34px; }
 
 .brand-type { display: flex; flex-direction: column; line-height: 1; }
@@ -118,6 +119,8 @@ a:focus-visible { outline: 3px solid var(--route); outline-offset: 4px; }
 
 .nav-links a { color: rgba(248, 251, 253, .74); text-decoration: none; }
 .nav-links a:hover { color: var(--sky); }
+.nav-links .language-switch { color: var(--sky); white-space: nowrap; }
+.nav-links .language-switch:hover { color: var(--white); }
 
 .nav-links .nav-download {
   padding: 8px 12px;
@@ -344,6 +347,9 @@ figcaption,
 .section-intro-row h2 span,
 .layers-grid h2 span { color: var(--blue); }
 
+.section-intro-row h2 span.title-lead,
+.layers-grid h2 span.title-lead { color: inherit; }
+
 .section-intro {
   max-width: 500px;
   margin: 20px 0 0;
@@ -475,7 +481,9 @@ code { padding: 2px 4px; background: rgba(90, 175, 106, .12); color: var(--blue-
 }
 
 .footer-brand { display: inline-flex; align-items: center; gap: 8px; color: var(--white); }
-.footer-brand .brand-mark { width: 20px; height: 20px; font-size: 20px; }
+.footer-brand .brand-mark { width: 20px; height: 20px; }
+.footer-brand .brand-mark img,
+.footer-brand .brand-mark svg { width: 20px; height: 20px; }
 
 @media (max-width: 980px) {
   .hero-inner { grid-template-columns: 1fr; gap: 42px; min-height: auto; padding-top: 112px; }
@@ -490,9 +498,11 @@ code { padding: 2px 4px; background: rgba(90, 175, 106, .12); color: var(--blue-
   .page-width, .nav-shell { width: min(calc(100% - 36px), var(--max)); }
   .site-nav { position: relative; background: var(--ink); }
   .nav-shell { min-height: 68px; }
-  .nav-links { gap: 0; }
-  .nav-links > a:not(.nav-download) { display: none; }
-  .nav-links .nav-download { padding: 8px 10px; font-size: 10px; }
+  .nav-links { gap: 9px; font-size: 10px; letter-spacing: .04em; }
+  .nav-links > a:not(.nav-download):not(.language-switch) { display: none; }
+  .nav-links .nav-download { padding: 8px 7px; font-size: 9px; }
+  .brand { gap: 6px; }
+  .brand-type strong { font-size: 13px; }
   .hero-inner { padding-top: 58px; padding-bottom: 44px; }
   .hero h1 { font-size: clamp(39px, 11.5vw, 60px); }
   .hero-lede { font-size: 15px; }

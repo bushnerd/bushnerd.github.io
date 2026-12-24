@@ -4,31 +4,30 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#5AAF6A">
-    <meta name="description" content="2bulu Map Layers：为两步路网页版轨迹地图增加多种底图、等高线、坐标转换和天气入口。">
-    <title>2bulu Map Layers · 轨迹地图的另一种视角</title>
+    <meta name="description" data-i18n="metaDescription" content="2bulu Map Layers：为两步路网页版轨迹地图增加多种底图、等高线、坐标转换和天气入口。">
+    <title data-i18n="pageTitle">2bulu Map Layers · 轨迹地图的另一种视角</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles.css">
+    <script src="./site.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
+    <a class="skip-link" href="#main" data-i18n="skipLink">跳到主要内容</a>
 
     <header class="site-nav">
       <div class="nav-shell">
-        <a class="brand" href="#top" aria-label="2bulu Map Layers 首页">
+        <a class="brand" href="#top" aria-label="2bulu Map Layers 首页" data-i18n-aria-label="brandLabel">
           <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M4 24.5C8.5 17 12 13 16.5 13c4.2 0 5.8 3.5 8.7 3.5 1.8 0 3.3-1 4.3-2.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              <path d="M4 29c4.8-7.4 8.7-10.3 13-10.3 4.3 0 5.9 3.2 9.1 3.2 1.8 0 3.1-.7 3.9-1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
-              <circle cx="16.5" cy="13" r="2.4" fill="currentColor"/>
-            </svg>
+            <img src="./favicon.svg" alt="" width="34" height="34">
           </span>
           <span class="brand-type"><strong>2BULU</strong><small>MAP LAYERS</small></span>
         </a>
-        <nav class="nav-links" aria-label="页面导航">
-          <a href="#features">功能</a>
-          <a href="#layers">图层</a>
-          <a href="#install">安装</a>
-          <a class="nav-download" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx">下载 v1.0 <span aria-hidden="true">↗</span></a>
+        <nav class="nav-links" aria-label="页面导航" data-i18n-aria-label="navLabel">
+          <a href="#features" data-i18n="navFeatures">功能</a>
+          <a href="#layers" data-i18n="navLayers">图层</a>
+          <a href="#install" data-i18n="navInstall">安装</a>
+          <a class="language-switch" href="?lang=en" lang="en" hreflang="en" aria-label="Switch language to English" data-i18n-aria-label="switchToEnglish">English</a>
+          <a class="nav-download" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx" data-i18n="downloadNav">下载 v1.0 <span aria-hidden="true">↗</span></a>
+          <a class="nav-download nav-download-mirror" href="https://gitee.com/scutxd/bushnerd.github.io/raw/v5/quartz/static/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx" aria-label="Gitee 国内镜像下载" data-i18n="downloadMirror" data-i18n-aria-label="downloadMirrorAria">Gitee 镜像 <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
@@ -37,97 +36,98 @@
       <section class="hero" id="top">
         <div class="hero-inner page-width">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span> 两步路网页版 / CHROME EXTENSION</p>
-            <h1>把轨迹地图，<em>换成你需要的视角。</em></h1>
-            <p class="hero-lede">卫星影像、户外地图、等高线、坐标转换和天气入口，都放回同一张轨迹地图里。</p>
+            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">两步路网页版 / CHROME EXTENSION</span></p>
+            <h1><span data-i18n="heroTitle">把轨迹地图，</span><em data-i18n="heroTitleEm">换成你需要的视角。</em></h1>
+            <p class="hero-lede" data-i18n="heroLede">卫星影像、户外地图、等高线、坐标转换和天气入口，都放回同一张轨迹地图里。</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx">下载 v1.0 <small>.crx</small></a>
-              <a class="button button-quiet" href="#install">查看安装步骤 <span aria-hidden="true">↓</span></a>
+              <a class="button button-primary" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx"><span data-i18n="downloadVersion">下载 v1.0</span><small>.crx</small></a>
+              <a class="button button-quiet" href="#install"><span data-i18n="viewInstall">查看安装步骤</span><span aria-hidden="true">↓</span></a>
             </div>
-            <div class="hero-facts" aria-label="产品信息">
-              <span>适用&nbsp; 2bulu.com/track/*</span>
-              <span>坐标&nbsp; GCJ02 ↔ WGS84</span>
-              <span>运行&nbsp; 浏览器本地</span>
+            <div class="hero-facts" aria-label="产品信息" data-i18n-aria-label="productInfo">
+              <span data-i18n="factSite">适用&nbsp; 2bulu.com/track/*</span>
+              <span data-i18n="factCoordinates">坐标&nbsp; GCJ02 ↔ WGS84</span>
+              <span data-i18n="factRuntime">运行&nbsp; 浏览器本地</span>
             </div>
           </div>
 
           <div class="hero-visual">
             <picture>
               <source media="(min-width: 701px)" srcset="./assets/track-satellite.webp">
-              <img class="hero-visual-image" src="./assets/track-contour.webp" alt="2bulu Map Layers 实际页面截图，显示轨迹、地图图层控件和坐标信息" width="1692" height="1098" fetchpriority="high">
+              <img class="hero-visual-image" src="./assets/track-contour.webp" alt="2bulu Map Layers 实际页面截图，显示轨迹、地图图层控件和坐标信息" data-i18n-alt="screenshotAlt" width="1692" height="1098" fetchpriority="high">
             </picture>
           </div>
         </div>
       </section>
 
-      <section class="signal-bar" aria-label="功能摘要">
+      <section class="signal-bar" aria-label="功能摘要" data-i18n-aria-label="summaryLabel">
         <div class="page-width signal-inner">
-          <span>一条路线</span><i></i><strong>四种判断</strong><i></i><span>卫星 · 地形 · 等高线 · 坐标</span>
+          <span data-i18n="signalRoute">一条路线</span><i></i><strong data-i18n="signalJudgements">四种判断</strong><i></i><span data-i18n="signalViews">卫星 · 地形 · 等高线 · 坐标</span>
         </div>
       </section>
 
       <section class="section page-width" id="features">
         <div class="section-intro-row">
-          <p class="section-kicker">功能</p>
+          <p class="section-kicker" data-i18n="featuresKicker">功能</p>
           <div>
-            <h2>少一点切换，<br><span>多一点判断。</span></h2>
-            <p class="section-intro">同一条轨迹，换一张底图就会暴露不同的信息。扩展把这些视角收进地图上方的控件。</p>
+            <h2><span class="title-lead" data-i18n="featuresTitle">少一点切换，</span><br><span data-i18n="featuresTitleEm">多一点判断。</span></h2>
+            <p class="section-intro" data-i18n="featuresIntro">同一条轨迹，换一张底图就会暴露不同的信息。扩展把这些视角收进地图上方的控件。</p>
           </div>
         </div>
         <div class="feature-grid">
-          <article class="feature-card"><span class="feature-no">01</span><h3>多种底图</h3><p>高德、天地图、ArcGIS、CyclOSM、Mapy 和谷歌图层随时切换。</p></article>
-          <article class="feature-card"><span class="feature-no">02</span><h3>等高线</h3><p>在 WGS84 底图上开启 ArcGIS 矢量等高线，调整颜色和透明度。</p></article>
-          <article class="feature-card"><span class="feature-no">03</span><h3>坐标卡片</h3><p>右键地图查看并复制 GCJ02 / WGS84 六位小数坐标。</p></article>
-          <article class="feature-card feature-card-blue"><span class="feature-no">04</span><h3>海拔与天气</h3><p>查询海拔，并把 WGS84 坐标交给 Windy 或 Meteoblue。</p></article>
+          <article class="feature-card"><span class="feature-no">01</span><h3 data-i18n="featureMapsTitle">多种底图</h3><p data-i18n="featureMapsText">高德、天地图、ArcGIS、CyclOSM、Mapy 和谷歌图层随时切换。</p></article>
+          <article class="feature-card"><span class="feature-no">02</span><h3 data-i18n="featureContoursTitle">等高线</h3><p data-i18n="featureContoursText">在 WGS84 底图上开启 ArcGIS 矢量等高线，调整颜色和透明度。</p></article>
+          <article class="feature-card"><span class="feature-no">03</span><h3 data-i18n="featureCoordinatesTitle">坐标卡片</h3><p data-i18n="featureCoordinatesText">右键地图查看并复制 GCJ02 / WGS84 六位小数坐标。</p></article>
+          <article class="feature-card feature-card-blue"><span class="feature-no">04</span><h3 data-i18n="featureWeatherTitle">海拔与天气</h3><p data-i18n="featureWeatherText">查询海拔，并把 WGS84 坐标交给 Windy 或 Meteoblue。</p></article>
+        </div>
       </section>
 
       <section class="layers-section" id="layers">
         <div class="page-width layers-grid">
           <div>
-            <p class="section-kicker">图层</p>
-            <h2>坐标系不同，<br><span>对齐方式也不同。</span></h2>
-            <p>扩展会在切换底图时处理坐标系，避免轨迹和底图悄悄错位。</p>
+            <p class="section-kicker" data-i18n="layersKicker">图层</p>
+            <h2><span class="title-lead" data-i18n="layersTitle">坐标系不同，</span><br><span data-i18n="layersTitleEm">对齐方式也不同。</span></h2>
+            <p data-i18n="layersIntro">扩展会在切换底图时处理坐标系，避免轨迹和底图悄悄错位。</p>
           </div>
-          <div class="layer-list" aria-label="图层和坐标系">
-            <div class="layer-row layer-head"><span>图层</span><span>坐标系</span><span>用途</span></div>
-            <div class="layer-row"><strong>高德矢量</strong><b>GCJ02</b><span>道路 / 地名</span></div>
-            <div class="layer-row"><strong>天地图</strong><b>WGS84</b><span>卫星底图</span></div>
-            <div class="layer-row"><strong>ArcGIS</strong><b>WGS84</b><span>卫星影像</span></div>
-            <div class="layer-row"><strong>CyclOSM / Mapy</strong><b>WGS84</b><span>户外地形</span></div>
-            <div class="layer-row"><strong>谷歌地标 / 道路</strong><b>GCJ02</b><span>卫星注记</span></div>
-            <div class="layer-row"><strong>等高线</strong><b>WGS84</b><span>判断爬升</span></div>
+          <div class="layer-list" aria-label="图层和坐标系" data-i18n-aria-label="layerListLabel">
+            <div class="layer-row layer-head"><span data-i18n="tableLayer">图层</span><span data-i18n="tableCoordinates">坐标系</span><span data-i18n="tableUse">用途</span></div>
+            <div class="layer-row"><strong data-i18n="layerAmap">高德矢量</strong><b>GCJ02</b><span data-i18n="useRoads">道路 / 地名</span></div>
+            <div class="layer-row"><strong data-i18n="layerTianditu">天地图</strong><b>WGS84</b><span data-i18n="useSatellite">卫星底图</span></div>
+            <div class="layer-row"><strong>ArcGIS</strong><b>WGS84</b><span data-i18n="useImagery">卫星影像</span></div>
+            <div class="layer-row"><strong>CyclOSM / Mapy</strong><b>WGS84</b><span data-i18n="useOutdoor">户外地形</span></div>
+            <div class="layer-row"><strong data-i18n="layerGoogle">谷歌地标 / 道路</strong><b>GCJ02</b><span data-i18n="useLabels">卫星注记</span></div>
+            <div class="layer-row"><strong data-i18n="layerContours">等高线</strong><b>WGS84</b><span data-i18n="useElevation">判断爬升</span></div>
           </div>
         </div>
       </section>
 
       <section class="install-section section page-width" id="install">
         <div class="section-intro-row install-heading">
-          <p class="section-kicker">安装</p>
+          <p class="section-kicker" data-i18n="installKicker">安装</p>
           <div>
-            <h2>三步，<br><span>装进浏览器。</span></h2>
-            <p class="section-intro">不需要账号，不需要修改两步路页面。下载 CRX，交给浏览器，然后打开轨迹。</p>
+            <h2><span class="title-lead" data-i18n="installTitle">三步，</span><br><span data-i18n="installTitleEm">装进浏览器。</span></h2>
+            <p class="section-intro" data-i18n="installIntro">不需要账号，不需要修改两步路页面。下载 CRX，交给浏览器，然后打开轨迹。</p>
           </div>
         </div>
         <div class="steps-grid">
-          <article class="step-card"><span>01</span><h3>下载 v1.0</h3><p>下载 <code>2bulu-map-layers-v1.0.crx</code>。</p></article>
-          <article class="step-card"><span>02</span><h3>打开扩展管理</h3><p>打开 <code>chrome://extensions</code>，开启开发者模式。</p></article>
-          <article class="step-card"><span>03</span><h3>刷新轨迹页</h3><p>拖入 CRX，打开或刷新 <code>2bulu.com/track</code>。</p></article>
+          <article class="step-card"><span>01</span><h3 data-i18n="stepDownloadTitle">下载 v1.0</h3><p><span data-i18n="stepDownloadText">下载</span> <code>2bulu-map-layers-v1.0.crx</code>。</p></article>
+          <article class="step-card"><span>02</span><h3 data-i18n="stepManageTitle">打开扩展管理</h3><p data-i18n="stepManageText">打开 chrome://extensions，开启开发者模式。</p></article>
+          <article class="step-card"><span>03</span><h3 data-i18n="stepRefreshTitle">刷新轨迹页</h3><p><span data-i18n="stepRefreshText">拖入 CRX，打开或刷新</span> <code>2bulu.com/track</code>。</p></article>
         </div>
-        <a class="install-button button button-primary" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx">下载 Chrome 扩展 <span aria-hidden="true">↗</span></a>
+        <a class="install-button button button-primary" href="/downloads/2bulu-map-layers-v1.0.crx" download="2bulu-map-layers-v1.0.crx"><span data-i18n="downloadChrome">下载 Chrome 扩展</span><span aria-hidden="true">↗</span></a>
       </section>
 
       <section class="privacy-section">
         <div class="page-width privacy-inner">
-          <p class="section-kicker">隐私</p>
-          <p>扩展本身不收集轨迹 ID、用户身份或浏览历史。地图瓦片由所选服务提供；海拔查询只向 Open-Meteo 发送 WGS84 坐标，Windy 和 Meteoblue 仅在你点击链接后接收坐标。</p>
+          <p class="section-kicker" data-i18n="privacyKicker">隐私</p>
+          <p data-i18n="privacyText">扩展本身不收集轨迹 ID、用户身份或浏览历史。地图瓦片由所选服务提供；海拔查询只向 Open-Meteo 发送 WGS84 坐标，Windy 和 Meteoblue 仅在你点击链接后接收坐标。</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="page-width footer-inner">
-        <span class="footer-brand"><span class="brand-mark" aria-hidden="true">⌁</span> 2BULU MAP LAYERS</span>
-        <span>v1.0 · MIT License · © 2026</span>
+        <span class="footer-brand"><span class="brand-mark" aria-hidden="true"><img src="./favicon.svg" alt="" width="20" height="20"></span> 2BULU MAP LAYERS</span>
+        <span data-i18n="footerMeta">v1.0 · MIT License · © 2026</span>
       </div>
     </footer>
   </body>
